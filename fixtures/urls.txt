@@ -1,0 +1,22 @@
+# Sample crawl / Search Console style URL export for a bilingual UAE store
+https://www.example.ae/collections/oud-perfume
+https://www.example.ae/collections/oud-perfume?page=2
+https://www.example.ae/collections/oud-perfume?sort_by=price-ascending
+https://www.example.ae/collections/oud-perfume?sort_by=price-descending
+https://www.example.ae/collections/oud-perfume?sort_by=best-selling
+https://www.example.ae/collections/oud-perfume?filter.v.availability=1
+https://www.example.ae/collections/oud-perfume?filter.v.option.Size=50ml
+https://www.example.ae/collections/oud-perfume?filter.v.option.Size=100ml
+https://www.example.ae/collections/oud-perfume?filter.v.option.Size=100ml&filter.v.price.lte=300
+https://www.example.ae/collections/oud-perfume?filter.v.price.lte=300&filter.v.option.Size=100ml
+https://www.example.ae/collections/oud-perfume?filter.v.option.Size=100ml&sort_by=price-ascending
+https://www.example.ae/collections/oud-perfume?utm_source=newsletter&utm_medium=email
+https://www.example.ae/ar/collections/oud-perfume
+https://www.example.ae/ar/collections/oud-perfume?filter.v.option.%D8%A7%D9%84%D8%AD%D8%AC%D9%85=100ml
+https://www.example.ae/ar/collections/oud-perfume?filter.v.option.%D8%A7%D9%84%D8%AD%D8%AC%D9%85=100ml&filter.p.vendor=Example
+https://www.example.ae/ar/collections/oud-perfume?sort_by=created-descending
+https://www.example.ae/products/royal-oud?variant=44112233
+https://www.example.ae/products/royal-oud?fbclid=IwAR0abc
+https://www.example.ae/shop/?orderby=price&min_price=50&max_price=200
+https://www.example.ae/shop/?filter_color=black&query_type_color=or
+https://www.example.ae/shop/?add-to-cart=512
